@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background:white;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  background:linear-gradient(rgb(235, 235, 17),rgb(215, 88, 15));
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.moods button {
+  font-size: 24px;
+  margin: 5px;
+  padding: 10px;
+  background: #eef0f3;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#clear {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

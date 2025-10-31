@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Mood Tracker</title>
+
+  <!-- ✅ Connecting CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Daily Mood Tracker</h2>
+
+    <div class="moods">
+      <button data-mood="😀 Happy">😀</button>
+      <button data-mood="😐 Neutral">😐</button>
+      <button data-mood="😞 Sad">😞</button>
+      <button data-mood="😠 Angry">😠</button>
+      <button data-mood="🤩 Excited">🤩</button>
+    </div>
+
+    <h3>Mood History</h3>
+    <ul id="history"></ul>
+
+    <button id="clear">Clear History</button>
+  </div>
+
+  <!-- ✅ Connecting JavaScript -->
+  <script src="feels.js"></script>
+</body>
+</html>
